@@ -1,0 +1,78 @@
+{
+    "status": true,
+    "message": null,
+    "data": [
+        {
+            "Status": true,
+            "Name": "wg0",
+            "PrivateKey": "cHJpdmF0ZS1rZXktb2YtdGhlLWludGVyZmFjZS0wMDA=",
+            "PublicKey": "aW50ZXJmYWNlLXB1YmxpYy1rZXktd2cwLTAwMDAwMDA=",
+            "Address": "10.0.0.1/24",
+            "ListenPort": "51820",
+            "PreUp": "",
+            "PreDown": "",
+            "PostUp": "",
+            "PostDown": "",
+            "SaveConfig": false,
+            "DataUsage": {
+                "Total": 3.75,
+                "Sent": 2.5,
+                "Receive": 1.25
+            },
+            "ConnectedPeers": 1,
+            "TotalPeers": 2,
+            "Protocol": "wg",
+            "Table": "",
+            "Info": {
+                "Description": "",
+                "OverridePeerSettings": {
+                    "DNS": "",
+                    "EndpointAllowedIPs": "",
+                    "MTU": "",
+                    "PersistentKeepalive": "",
+                    "PeerRemoteEndpoint": "",
+                    "ListenPort": ""
+                },
+                "PeerGroups": {},
+                "PeerTrafficTracking": true,
+                "PeerHistoricalEndpointTracking": true
+            }
+        },
+        {
+            "Status": false,
+            "Name": "awg0",
+            "PrivateKey": "cHJpdmF0ZS1rZXktb2YtdGhlLWludGVyZmFjZS0wMDA=",
+            "PublicKey": "YW1uZXppYS1wdWJsaWMta2V5LWF3ZzAtMDAwMDAwMDA=",
+            "Address": "10.1.0.1/24",
+            "ListenPort": "51821",
+            "PreUp": "",
+            "PreDown": "",
+            "PostUp": "",
+            "PostDown": "",
+            "SaveConfig": false,
+            "DataUsage": {
+                "Total": 0.0,
+                "Sent": 0.0,
+                "Receive": 0.0
+            },
+            "ConnectedPeers": 0,
+            "TotalPeers": 0,
+            "Protocol": "awg",
+            "Table": "",
+            "Info": {
+                "Description": "",
+                "OverridePeerSettings": {
+                    "DNS": "",
+                    "EndpointAllowedIPs": "",
+                    "MTU": "",
+                    "PersistentKeepalive": "",
+                    "PeerRemoteEndpoint": "",
+                    "ListenPort": ""
+                },
+                "PeerGroups": {},
+                "PeerTrafficTracking": true,
+                "PeerHistoricalEndpointTracking": true
+            }
+        }
+    ]
+}
