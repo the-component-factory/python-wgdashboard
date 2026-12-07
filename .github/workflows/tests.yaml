@@ -69,7 +69,7 @@ jobs:
       # GitHub gives no OIDC token to pull requests from forks.
       - name: 🔑 Authenticate with SonarQube Cloud
         if: github.event.pull_request.head.repo.fork != true
-        uses: SonarSource/sonarqube-auth-action@v1.2
+        uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad # v1.2
       - name: SonarQube Cloud Scan
         if: github.event.pull_request.head.repo.fork != true
-        uses: SonarSource/sonarqube-scan-action@v8.5.1
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
