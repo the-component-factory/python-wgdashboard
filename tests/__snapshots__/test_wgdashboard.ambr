@@ -1,0 +1,100 @@
+# serializer version: 1
+# name: test_get_configuration_info
+  dict({
+    'configuration': dict({
+      'address': '10.0.0.1/24',
+      'connected_peers': 1,
+      'data_usage': dict({
+        'received': 1.25,
+        'sent': 2.5,
+        'total': 3.75,
+      }),
+      'listen_port': '51820',
+      'name': 'wg0',
+      'protocol': 'wg',
+      'public_key': 'aW50ZXJmYWNlLXB1YmxpYy1rZXktd2cwLTAwMDAwMDA=',
+      'status': True,
+      'total_peers': 2,
+    }),
+    'peers': list([
+      dict({
+        'allowed_ip': '10.0.0.2/32',
+        'cumu_data': 0.75,
+        'cumu_receive': 0.25,
+        'cumu_sent': 0.5,
+        'endpoint': '203.0.113.5:40000',
+        'id': 'cGhvbmUtcHVibGljLWtleS0wMDAwMDAwMDAwMDAwMDA=',
+        'latest_handshake': '0:00:42',
+        'name': 'Phone',
+        'status': 'running',
+        'total_data': 2.25,
+        'total_receive': 0.75,
+        'total_sent': 1.5,
+      }),
+      dict({
+        'allowed_ip': '10.0.0.3/32',
+        'cumu_data': 0.75,
+        'cumu_receive': 0.25,
+        'cumu_sent': 0.5,
+        'endpoint': 'N/A',
+        'id': 'bGFwdG9wLXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=',
+        'latest_handshake': 'No Handshake',
+        'name': 'Laptop',
+        'status': 'stopped',
+        'total_data': 0.0,
+        'total_receive': 0.0,
+        'total_sent': 0.0,
+      }),
+    ]),
+    'restricted_peers': list([
+      dict({
+        'allowed_ip': '10.0.0.4/32',
+        'cumu_data': 0.0,
+        'cumu_receive': 0.0,
+        'cumu_sent': 0.0,
+        'endpoint': 'N/A',
+        'id': 'dGFibGV0LXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=',
+        'latest_handshake': 'N/A',
+        'name': '',
+        'status': 'stopped',
+        'total_data': 0.0,
+        'total_receive': 0.0,
+        'total_sent': 0.0,
+      }),
+    ]),
+  })
+# ---
+# name: test_get_configurations
+  list([
+    dict({
+      'address': '10.0.0.1/24',
+      'connected_peers': 1,
+      'data_usage': dict({
+        'received': 1.25,
+        'sent': 2.5,
+        'total': 3.75,
+      }),
+      'listen_port': '51820',
+      'name': 'wg0',
+      'protocol': 'wg',
+      'public_key': 'aW50ZXJmYWNlLXB1YmxpYy1rZXktd2cwLTAwMDAwMDA=',
+      'status': True,
+      'total_peers': 2,
+    }),
+    dict({
+      'address': '10.1.0.1/24',
+      'connected_peers': 0,
+      'data_usage': dict({
+        'received': 0.0,
+        'sent': 0.0,
+        'total': 0.0,
+      }),
+      'listen_port': '51821',
+      'name': 'awg0',
+      'protocol': 'awg',
+      'public_key': 'YW1uZXppYS1wdWJsaWMta2V5LWF3ZzAtMDAwMDAwMDA=',
+      'status': False,
+      'total_peers': 0,
+    }),
+  ])
+# ---
