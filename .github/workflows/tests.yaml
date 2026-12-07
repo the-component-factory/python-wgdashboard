@@ -40,6 +40,10 @@ jobs:
   coverage:
     runs-on: ubuntu-latest
     needs: pytest
+    permissions:
+      # SonarQube Cloud trades the GitHub OIDC token for a short-lived token.
+      id-token: write
+      contents: read
     steps:
       - name: ⤵️ Check out code from GitHub
         uses: actions/checkout@v7.0.1
@@ -62,9 +66,10 @@ jobs:
         with:
           fail_ci_if_error: true
           token: ${{ secrets.CODECOV_TOKEN }}
-      - name: SonarCloud Scan
-        if: github.event.pull_request.head.repo.fork == false
-        uses: SonarSource/sonarcloud-github-action@v5.0.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      # GitHub gives no OIDC token to pull requests from forks.
+      - name: 🔑 Authenticate with SonarQube Cloud
+        if: github.event.pull_request.head.repo.fork != true
+        uses: SonarSource/sonarqube-auth-action@v1.2
+      - name: SonarQube Cloud Scan
+        if: github.event.pull_request.head.repo.fork != true
+        uses: SonarSource/sonarqube-scan-action@v8.5.1
